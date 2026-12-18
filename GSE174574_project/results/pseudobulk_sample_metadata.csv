@@ -1,0 +1,13 @@
+sample,condition,cell_type,n_cells
+Sham1,Sham,Astrocyte,391
+Sham2,Sham,Astrocyte,399
+Sham3,Sham,Astrocyte,504
+MCAO1,MCAO,Astrocyte,1005
+MCAO2,MCAO,Astrocyte,946
+MCAO3,MCAO,Astrocyte,694
+Sham1,Sham,Microglia,2163
+Sham2,Sham,Microglia,2013
+Sham3,Sham,Microglia,2383
+MCAO1,MCAO,Microglia,2476
+MCAO2,MCAO,Microglia,2408
+MCAO3,MCAO,Microglia,1771

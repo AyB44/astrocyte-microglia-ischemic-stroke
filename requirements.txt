@@ -1,0 +1,12 @@
+scanpy
+anndata
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+leidenalg
+igraph
+gseapy
+liana
+adjustText
